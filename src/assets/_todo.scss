@@ -1,0 +1,83 @@
+.todo__remaining {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+  color: #666;
+}
+
+.todo__list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.todo__item {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.todo__item--completed {
+  color: #999;
+}
+
+.todo__checkbox {
+  margin-right: 1rem;
+  cursor: pointer;
+}
+
+.todo__text {
+  flex-grow: 1;
+  margin-right: 1rem;
+}
+
+.todo__edit-input {
+  flex-grow: 1;
+  padding: 0.3rem;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+}
+
+.todo__edit-input:focus {
+  outline: none;
+  border-color: #666;
+}
+
+.todo__input-container {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.todo__input {
+  flex-grow: 1;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+}
+
+.todo__input:focus {
+  outline: none;
+  border-color: #666;
+}
+
+.todo__input::placeholder {
+  color: #999;
+}
+
+.todo__button {
+  padding: 0.5rem 1rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.todo__button:hover {
+  background-color: #45a049;
+}
+
+.todo__button:active {
+  background-color: #3d8b40;
+}
